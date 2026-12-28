@@ -9,9 +9,9 @@
 # Basic Site Settings
 locale: "en-GB"
 site_theme: "default"
-title: "Adam Boudoukha"
+title: "Adam B."
 title_separator: "-"
-name: &name "Adam Boudoukha"
+name: &name "Adam B."
 description: &description "Cybersecurity & AI"
 url: "https://adambdk.com"
 baseurl: ""
@@ -22,13 +22,13 @@ repository: "AdamBdk/adambdk.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   avatar: "profile.png"
-  name: "Adam Boudoukha"
+  name: "Adam B."
   pronouns:
   bio: "Security Analyst"
   location: "United Kingdom"
   employer: "Acast"
   uri:
-  email: "boudoukha.adam@gmail.com"
+  email:
 
   # Academic websites
   academia         : # URL
